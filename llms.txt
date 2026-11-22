@@ -1,0 +1,19 @@
+# property-tenant-scoped-key-java
+
+> A Spring-style Java migration example for one scoped property tenant key and its owning user.
+
+## What this repository proves
+
+User outcome: Shows one tenant workflow with a scoped key, owning user, and local work planning.
+Use case: tenant credential ownership
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Authorization: Bearer`
+
+Infrai capabilities used: account.keys.create, auth.user.create
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
